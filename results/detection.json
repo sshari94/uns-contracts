@@ -1,0 +1,1168 @@
+{
+ "config": {
+  "edges": 4,
+  "devices": 5,
+  "period_ms": 1000,
+  "duration_ms": 1200000,
+  "trials": 20
+ },
+ "learned_contract": {
+  "Temperature": {
+   "datatype": 10,
+   "unit": "degC",
+   "kind": "analog",
+   "lo": 59.66383045914372,
+   "hi": 70.14748527515992,
+   "max_step": 4.537190921876125
+  },
+  "Pressure": {
+   "datatype": 10,
+   "unit": "bar",
+   "kind": "analog",
+   "lo": 5.335646471161514,
+   "hi": 6.72407434189867,
+   "max_step": 0.6730000608817948
+  },
+  "SpindleSpeed": {
+   "datatype": 3,
+   "unit": "rpm",
+   "kind": "analog",
+   "lo": 1424.7,
+   "hi": 1584.3,
+   "max_step": 72.0
+  },
+  "Vibration": {
+   "datatype": 9,
+   "unit": "mm/s",
+   "kind": "analog",
+   "lo": -0.2572292484343052,
+   "hi": 3.832596468180418,
+   "max_step": 1.9617176055908203
+  },
+  "PartCount": {
+   "datatype": 8,
+   "unit": "count",
+   "kind": "counter",
+   "lo": null,
+   "hi": null,
+   "max_step": null
+  },
+  "State": {
+   "datatype": 12,
+   "unit": null,
+   "kind": "enum",
+   "lo": null,
+   "hi": null,
+   "max_step": null
+  },
+  "Alarm": {
+   "datatype": 11,
+   "unit": null,
+   "kind": "bool",
+   "lo": null,
+   "hi": null,
+   "max_step": null
+  }
+ },
+ "faults": {
+  "type_change": {
+   "none": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "protobuf-schema": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "typed-registry": {
+    "detected": 20,
+    "latency_s": [
+     0.315,
+     0.222,
+     0.391,
+     0.428,
+     0.892,
+     0.192,
+     0.943,
+     0.181,
+     0.015,
+     0.988,
+     0.382,
+     0.741,
+     0.838,
+     0.217,
+     0.995,
+     0.22,
+     0.253,
+     0.07,
+     0.343,
+     0.66
+    ],
+    "rules": {
+     "datatype": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.36250000000000004
+   },
+   "contracts-learned": {
+    "detected": 20,
+    "latency_s": [
+     0.315,
+     0.222,
+     0.391,
+     0.428,
+     0.892,
+     0.192,
+     0.943,
+     0.181,
+     0.015,
+     0.988,
+     0.382,
+     0.741,
+     0.838,
+     0.217,
+     0.995,
+     0.22,
+     0.253,
+     0.07,
+     0.343,
+     0.66
+    ],
+    "rules": {
+     "datatype": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.36250000000000004
+   },
+   "contracts-authored": {
+    "detected": 20,
+    "latency_s": [
+     0.315,
+     0.222,
+     0.391,
+     0.428,
+     0.892,
+     0.192,
+     0.943,
+     0.181,
+     0.015,
+     0.988,
+     0.382,
+     0.741,
+     0.838,
+     0.217,
+     0.995,
+     0.22,
+     0.253,
+     0.07,
+     0.343,
+     0.66
+    ],
+    "rules": {
+     "datatype": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.36250000000000004
+   }
+  },
+  "rename_on_rebirth": {
+   "none": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "protobuf-schema": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "typed-registry": {
+    "detected": 20,
+    "latency_s": [
+     0.95,
+     0.978,
+     0.0,
+     0.27,
+     0.995,
+     0.987,
+     0.598,
+     0.205,
+     0.444,
+     0.356,
+     0.087,
+     0.445,
+     0.516,
+     0.152,
+     0.403,
+     0.922,
+     0.116,
+     0.545,
+     0.87,
+     0.193
+    ],
+    "rules": {
+     "required-missing": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.4445
+   },
+   "contracts-learned": {
+    "detected": 20,
+    "latency_s": [
+     0.95,
+     0.978,
+     0.0,
+     0.27,
+     0.995,
+     0.987,
+     0.598,
+     0.205,
+     0.444,
+     0.356,
+     0.087,
+     0.445,
+     0.516,
+     0.152,
+     0.403,
+     0.922,
+     0.116,
+     0.545,
+     0.87,
+     0.193
+    ],
+    "rules": {
+     "required-missing": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.4445
+   },
+   "contracts-authored": {
+    "detected": 20,
+    "latency_s": [
+     0.95,
+     0.978,
+     0.0,
+     0.27,
+     0.995,
+     0.987,
+     0.598,
+     0.205,
+     0.444,
+     0.356,
+     0.087,
+     0.445,
+     0.516,
+     0.152,
+     0.403,
+     0.922,
+     0.116,
+     0.545,
+     0.87,
+     0.193
+    ],
+    "rules": {
+     "required-missing": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.4445
+   }
+  },
+  "unit_change_declared": {
+   "none": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "protobuf-schema": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "typed-registry": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "contracts-learned": {
+    "detected": 20,
+    "latency_s": [
+     0.871,
+     0.285,
+     0.24,
+     0.523,
+     0.506,
+     0.938,
+     0.275,
+     0.648,
+     0.501,
+     0.41,
+     0.43,
+     0.39,
+     0.796,
+     0.12,
+     0.303,
+     0.097,
+     0.143,
+     0.558,
+     0.815,
+     0.605
+    ],
+    "rules": {
+     "unit": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.4655
+   },
+   "contracts-authored": {
+    "detected": 20,
+    "latency_s": [
+     0.871,
+     0.285,
+     0.24,
+     0.523,
+     0.506,
+     0.938,
+     0.275,
+     0.648,
+     0.501,
+     0.41,
+     0.43,
+     0.39,
+     0.796,
+     0.12,
+     0.303,
+     0.097,
+     0.143,
+     0.558,
+     0.815,
+     0.605
+    ],
+    "rules": {
+     "unit": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.4655
+   }
+  },
+  "unit_change_silent": {
+   "none": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "protobuf-schema": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "typed-registry": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "contracts-learned": {
+    "detected": 20,
+    "latency_s": [
+     0.573,
+     0.32,
+     0.291,
+     0.753,
+     0.293,
+     0.234,
+     0.77,
+     0.715,
+     0.886,
+     0.974,
+     0.869,
+     0.586,
+     0.407,
+     0.966,
+     0.6,
+     0.009,
+     0.678,
+     0.224,
+     0.922,
+     0.079
+    ],
+    "rules": {
+     "range": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.593
+   },
+   "contracts-authored": {
+    "detected": 20,
+    "latency_s": [
+     0.573,
+     0.32,
+     0.291,
+     0.753,
+     0.293,
+     0.234,
+     0.77,
+     0.715,
+     0.886,
+     0.974,
+     0.869,
+     0.586,
+     0.407,
+     0.966,
+     0.6,
+     0.009,
+     0.678,
+     0.224,
+     0.922,
+     0.079
+    ],
+    "rules": {
+     "range": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.593
+   }
+  },
+  "alias_reuse": {
+   "none": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "protobuf-schema": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "typed-registry": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "contracts-learned": {
+    "detected": 20,
+    "latency_s": [
+     0.626,
+     0.699,
+     0.739,
+     0.215,
+     0.083,
+     0.807,
+     0.228,
+     0.648,
+     0.405,
+     0.678,
+     0.992,
+     0.793,
+     0.342,
+     0.477,
+     0.759,
+     0.517,
+     0.36,
+     0.39,
+     0.284,
+     0.425
+    ],
+    "rules": {
+     "alias-changed": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.497
+   },
+   "contracts-authored": {
+    "detected": 20,
+    "latency_s": [
+     0.626,
+     0.699,
+     0.739,
+     0.215,
+     0.083,
+     0.807,
+     0.228,
+     0.648,
+     0.405,
+     0.678,
+     0.992,
+     0.793,
+     0.342,
+     0.477,
+     0.759,
+     0.517,
+     0.36,
+     0.39,
+     0.284,
+     0.425
+    ],
+    "rules": {
+     "alias-changed": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.497
+   }
+  },
+  "frozen_value": {
+   "none": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "protobuf-schema": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "typed-registry": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "contracts-learned": {
+    "detected": 20,
+    "latency_s": [
+     29.718,
+     29.242,
+     29.873,
+     29.057,
+     29.233,
+     29.692,
+     29.993,
+     29.712,
+     29.503,
+     29.019,
+     29.336,
+     29.776,
+     29.385,
+     29.418,
+     29.999,
+     29.855,
+     29.826,
+     29.347,
+     29.606,
+     29.029
+    ],
+    "rules": {
+     "flatline": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 29.5545
+   },
+   "contracts-authored": {
+    "detected": 20,
+    "latency_s": [
+     29.718,
+     29.242,
+     29.873,
+     29.057,
+     29.233,
+     29.692,
+     29.993,
+     29.712,
+     29.503,
+     29.019,
+     29.336,
+     29.776,
+     29.385,
+     29.418,
+     29.999,
+     29.855,
+     29.826,
+     29.347,
+     29.606,
+     29.029
+    ],
+    "rules": {
+     "flatline": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 29.5545
+   }
+  },
+  "out_of_range": {
+   "none": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "protobuf-schema": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "typed-registry": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "contracts-learned": {
+    "detected": 20,
+    "latency_s": [
+     0.955,
+     4.279,
+     0.115,
+     3.039,
+     12.388,
+     0.463,
+     3.169,
+     3.456,
+     0.26,
+     7.555,
+     10.39,
+     1.132,
+     2.748,
+     3.145,
+     5.938,
+     1.06,
+     10.876,
+     1.517,
+     2.138,
+     5.743
+    ],
+    "rules": {
+     "range": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 3.092
+   },
+   "contracts-authored": {
+    "detected": 20,
+    "latency_s": [
+     0.955,
+     4.279,
+     0.115,
+     3.039,
+     12.388,
+     0.463,
+     3.169,
+     3.456,
+     0.26,
+     7.555,
+     10.39,
+     1.132,
+     2.748,
+     3.145,
+     5.938,
+     1.06,
+     10.876,
+     1.517,
+     2.138,
+     5.743
+    ],
+    "rules": {
+     "range": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 3.092
+   }
+  },
+  "seq_gap": {
+   "none": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "protobuf-schema": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "typed-registry": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "contracts-learned": {
+    "detected": 20,
+    "latency_s": [
+     1.639,
+     0.173,
+     1.774,
+     0.159,
+     1.488,
+     0.449,
+     0.236,
+     0.092,
+     1.851,
+     0.761,
+     0.904,
+     2.871,
+     1.48,
+     1.336,
+     1.059,
+     0.024,
+     0.865,
+     1.294,
+     0.594,
+     0.616
+    ],
+    "rules": {
+     "seq": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.8845000000000001
+   },
+   "contracts-authored": {
+    "detected": 20,
+    "latency_s": [
+     1.639,
+     0.173,
+     1.774,
+     0.159,
+     1.488,
+     0.449,
+     0.236,
+     0.092,
+     1.851,
+     0.761,
+     0.904,
+     2.871,
+     1.48,
+     1.336,
+     1.059,
+     0.024,
+     0.865,
+     1.294,
+     0.594,
+     0.616
+    ],
+    "rules": {
+     "seq": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.8845000000000001
+   }
+  },
+  "clock_skew": {
+   "none": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "protobuf-schema": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "typed-registry": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "contracts-learned": {
+    "detected": 20,
+    "latency_s": [
+     0.657,
+     0.692,
+     0.338,
+     0.357,
+     0.519,
+     0.552,
+     0.598,
+     0.15,
+     0.521,
+     0.142,
+     0.065,
+     0.234,
+     0.101,
+     0.254,
+     0.25,
+     0.173,
+     0.082,
+     0.039,
+     0.537,
+     0.069
+    ],
+    "rules": {
+     "timestamp-skew": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.252
+   },
+   "contracts-authored": {
+    "detected": 20,
+    "latency_s": [
+     0.657,
+     0.692,
+     0.338,
+     0.357,
+     0.519,
+     0.552,
+     0.598,
+     0.15,
+     0.521,
+     0.142,
+     0.065,
+     0.234,
+     0.101,
+     0.254,
+     0.25,
+     0.173,
+     0.082,
+     0.039,
+     0.537,
+     0.069
+    ],
+    "rules": {
+     "timestamp-skew": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.252
+   }
+  },
+  "missing_in_birth": {
+   "none": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "protobuf-schema": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "typed-registry": {
+    "detected": 20,
+    "latency_s": [
+     0.075,
+     0.936,
+     0.768,
+     0.995,
+     0.505,
+     0.318,
+     0.943,
+     0.221,
+     0.048,
+     0.787,
+     0.321,
+     0.434,
+     0.609,
+     0.495,
+     0.782,
+     0.158,
+     0.657,
+     0.058,
+     0.133,
+     0.547
+    ],
+    "rules": {
+     "required-missing": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.5
+   },
+   "contracts-learned": {
+    "detected": 20,
+    "latency_s": [
+     0.075,
+     0.936,
+     0.768,
+     0.995,
+     0.505,
+     0.318,
+     0.943,
+     0.221,
+     0.048,
+     0.787,
+     0.321,
+     0.434,
+     0.609,
+     0.495,
+     0.782,
+     0.158,
+     0.657,
+     0.058,
+     0.133,
+     0.547
+    ],
+    "rules": {
+     "required-missing": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.5
+   },
+   "contracts-authored": {
+    "detected": 20,
+    "latency_s": [
+     0.075,
+     0.936,
+     0.768,
+     0.995,
+     0.505,
+     0.318,
+     0.943,
+     0.221,
+     0.048,
+     0.787,
+     0.321,
+     0.434,
+     0.609,
+     0.495,
+     0.782,
+     0.158,
+     0.657,
+     0.058,
+     0.133,
+     0.547
+    ],
+    "rules": {
+     "required-missing": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.5
+   }
+  },
+  "counter_reset": {
+   "none": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "protobuf-schema": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "typed-registry": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "contracts-learned": {
+    "detected": 20,
+    "latency_s": [
+     0.475,
+     0.335,
+     0.323,
+     0.33,
+     0.957,
+     0.806,
+     0.677,
+     0.347,
+     0.891,
+     0.749,
+     0.004,
+     0.261,
+     0.243,
+     0.357,
+     0.029,
+     0.359,
+     0.509,
+     0.32,
+     0.012,
+     0.978
+    ],
+    "rules": {
+     "monotonic": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.352
+   },
+   "contracts-authored": {
+    "detected": 20,
+    "latency_s": [
+     0.475,
+     0.335,
+     0.323,
+     0.33,
+     0.957,
+     0.806,
+     0.677,
+     0.347,
+     0.891,
+     0.749,
+     0.004,
+     0.261,
+     0.243,
+     0.357,
+     0.029,
+     0.359,
+     0.509,
+     0.32,
+     0.012,
+     0.978
+    ],
+    "rules": {
+     "monotonic": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 0.352
+   }
+  },
+  "rate_drop": {
+   "none": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "protobuf-schema": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "typed-registry": {
+    "detected": 0,
+    "latency_s": [],
+    "rules": {},
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "contracts-learned": {
+    "detected": 20,
+    "latency_s": [
+     5.807,
+     5.857,
+     5.184,
+     5.745,
+     5.831,
+     5.324,
+     5.236,
+     5.506,
+     5.914,
+     5.917,
+     5.239,
+     5.075,
+     5.041,
+     5.744,
+     5.605,
+     5.017,
+     5.115,
+     5.254,
+     5.663,
+     5.856
+    ],
+    "rules": {
+     "stale": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 5.5555
+   },
+   "contracts-authored": {
+    "detected": 20,
+    "latency_s": [
+     5.807,
+     5.857,
+     5.184,
+     5.745,
+     5.831,
+     5.324,
+     5.236,
+     5.506,
+     5.914,
+     5.917,
+     5.239,
+     5.075,
+     5.041,
+     5.744,
+     5.605,
+     5.017,
+     5.115,
+     5.254,
+     5.663,
+     5.856
+    ],
+    "rules": {
+     "stale": 20
+    },
+    "rate": 1.0,
+    "median_latency_s": 5.5555
+   }
+  }
+ },
+ "clean": {
+  "none": {
+   "alerts": 0,
+   "device_hours": 240,
+   "alerts_per_device_hour": 0.0,
+   "rules": {}
+  },
+  "protobuf-schema": {
+   "alerts": 0,
+   "device_hours": 240,
+   "alerts_per_device_hour": 0.0,
+   "rules": {}
+  },
+  "typed-registry": {
+   "alerts": 0,
+   "device_hours": 240,
+   "alerts_per_device_hour": 0.0,
+   "rules": {}
+  },
+  "contracts-learned": {
+   "alerts": 134,
+   "device_hours": 240,
+   "alerts_per_device_hour": 0.5583333333333333,
+   "rules": {
+    "range": 134
+   }
+  },
+  "contracts-authored": {
+   "alerts": 0,
+   "device_hours": 240,
+   "alerts_per_device_hour": 0.0,
+   "rules": {}
+  }
+ }
+}

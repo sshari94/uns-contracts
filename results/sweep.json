@@ -1,0 +1,559 @@
+{
+ "rescale": {
+  "0.8": {
+   "authored": {
+    "rate": 1.0,
+    "median_latency_s": 0.6575
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.6575
+   },
+   "learned-m0.1": {
+    "rate": 1.0,
+    "median_latency_s": 0.6575
+   },
+   "learned-m0.25": {
+    "rate": 1.0,
+    "median_latency_s": 0.6575
+   },
+   "learned-m0.5": {
+    "rate": 1.0,
+    "median_latency_s": 0.6575
+   },
+   "learned-m1.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.6575
+   },
+   "learned-m2.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.6575
+   }
+  },
+  "0.9": {
+   "authored": {
+    "rate": 0.3,
+    "median_latency_s": 0.587
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 1.126
+   },
+   "learned-m0.1": {
+    "rate": 1.0,
+    "median_latency_s": 7.4254999999999995
+   },
+   "learned-m0.25": {
+    "rate": 1.0,
+    "median_latency_s": 83.98150000000001
+   },
+   "learned-m0.5": {
+    "rate": 0.2,
+    "median_latency_s": 1236.828
+   },
+   "learned-m1.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m2.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   }
+  },
+  "0.95": {
+   "authored": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 63.916
+   },
+   "learned-m0.1": {
+    "rate": 1.0,
+    "median_latency_s": 174.97949999999997
+   },
+   "learned-m0.25": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m0.5": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m1.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m2.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   }
+  },
+  "0.98": {
+   "authored": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m0.0": {
+    "rate": 0.9,
+    "median_latency_s": 847.346
+   },
+   "learned-m0.1": {
+    "rate": 0.2,
+    "median_latency_s": 1322.134
+   },
+   "learned-m0.25": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m0.5": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m1.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m2.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   }
+  },
+  "1.02": {
+   "authored": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m0.0": {
+    "rate": 0.4,
+    "median_latency_s": 531.4304999999999
+   },
+   "learned-m0.1": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m0.25": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m0.5": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m1.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m2.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   }
+  },
+  "1.05": {
+   "authored": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 107.934
+   },
+   "learned-m0.1": {
+    "rate": 0.9,
+    "median_latency_s": 1081.093
+   },
+   "learned-m0.25": {
+    "rate": 0.1,
+    "median_latency_s": 1655.891
+   },
+   "learned-m0.5": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m1.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m2.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   }
+  },
+  "1.1": {
+   "authored": {
+    "rate": 0.7,
+    "median_latency_s": 0.41
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.5329999999999999
+   },
+   "learned-m0.1": {
+    "rate": 1.0,
+    "median_latency_s": 10.1375
+   },
+   "learned-m0.25": {
+    "rate": 1.0,
+    "median_latency_s": 87.2085
+   },
+   "learned-m0.5": {
+    "rate": 0.1,
+    "median_latency_s": 827.268
+   },
+   "learned-m1.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m2.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   }
+  },
+  "1.2": {
+   "authored": {
+    "rate": 1.0,
+    "median_latency_s": 0.6455
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.6455
+   },
+   "learned-m0.1": {
+    "rate": 1.0,
+    "median_latency_s": 0.6455
+   },
+   "learned-m0.25": {
+    "rate": 1.0,
+    "median_latency_s": 0.6455
+   },
+   "learned-m0.5": {
+    "rate": 1.0,
+    "median_latency_s": 0.6455
+   },
+   "learned-m1.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.6455
+   },
+   "learned-m2.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.6455
+   }
+  },
+  "1.5": {
+   "authored": {
+    "rate": 1.0,
+    "median_latency_s": 0.587
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.587
+   },
+   "learned-m0.1": {
+    "rate": 1.0,
+    "median_latency_s": 0.587
+   },
+   "learned-m0.25": {
+    "rate": 1.0,
+    "median_latency_s": 0.587
+   },
+   "learned-m0.5": {
+    "rate": 1.0,
+    "median_latency_s": 0.587
+   },
+   "learned-m1.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.587
+   },
+   "learned-m2.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.587
+   }
+  },
+  "2.0": {
+   "authored": {
+    "rate": 1.0,
+    "median_latency_s": 0.358
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.358
+   },
+   "learned-m0.1": {
+    "rate": 1.0,
+    "median_latency_s": 0.358
+   },
+   "learned-m0.25": {
+    "rate": 1.0,
+    "median_latency_s": 0.358
+   },
+   "learned-m0.5": {
+    "rate": 1.0,
+    "median_latency_s": 0.358
+   },
+   "learned-m1.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.358
+   },
+   "learned-m2.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.358
+   }
+  },
+  "2.5": {
+   "authored": {
+    "rate": 1.0,
+    "median_latency_s": 0.678
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.678
+   },
+   "learned-m0.1": {
+    "rate": 1.0,
+    "median_latency_s": 0.678
+   },
+   "learned-m0.25": {
+    "rate": 1.0,
+    "median_latency_s": 0.678
+   },
+   "learned-m0.5": {
+    "rate": 1.0,
+    "median_latency_s": 0.678
+   },
+   "learned-m1.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.678
+   },
+   "learned-m2.0": {
+    "rate": 1.0,
+    "median_latency_s": 0.678
+   }
+  }
+ },
+ "drift": {
+  "0.25": {
+   "authored": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 1014.5084999999999
+   },
+   "learned-m0.1": {
+    "rate": 0.6,
+    "median_latency_s": 1448.4915
+   },
+   "learned-m0.25": {
+    "rate": 0.1,
+    "median_latency_s": 1440.67
+   },
+   "learned-m0.5": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m1.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m2.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   }
+  },
+  "0.5": {
+   "authored": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 825.9300000000001
+   },
+   "learned-m0.1": {
+    "rate": 1.0,
+    "median_latency_s": 1053.0124999999998
+   },
+   "learned-m0.25": {
+    "rate": 1.0,
+    "median_latency_s": 1469.658
+   },
+   "learned-m0.5": {
+    "rate": 0.1,
+    "median_latency_s": 1700.042
+   },
+   "learned-m1.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m2.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   }
+  },
+  "1": {
+   "authored": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 446.68550000000005
+   },
+   "learned-m0.1": {
+    "rate": 1.0,
+    "median_latency_s": 549.843
+   },
+   "learned-m0.25": {
+    "rate": 1.0,
+    "median_latency_s": 817.5954999999999
+   },
+   "learned-m0.5": {
+    "rate": 1.0,
+    "median_latency_s": 1146.48
+   },
+   "learned-m1.0": {
+    "rate": 0.2,
+    "median_latency_s": 1638.48
+   },
+   "learned-m2.0": {
+    "rate": 0.0,
+    "median_latency_s": null
+   }
+  },
+  "2": {
+   "authored": {
+    "rate": 0.0,
+    "median_latency_s": null
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 196.5315
+   },
+   "learned-m0.1": {
+    "rate": 1.0,
+    "median_latency_s": 336.992
+   },
+   "learned-m0.25": {
+    "rate": 1.0,
+    "median_latency_s": 440.0455
+   },
+   "learned-m0.5": {
+    "rate": 1.0,
+    "median_latency_s": 571.6915
+   },
+   "learned-m1.0": {
+    "rate": 1.0,
+    "median_latency_s": 942.013
+   },
+   "learned-m2.0": {
+    "rate": 1.0,
+    "median_latency_s": 1636.0715
+   }
+  },
+  "5": {
+   "authored": {
+    "rate": 1.0,
+    "median_latency_s": 1438.191
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 142.80599999999998
+   },
+   "learned-m0.1": {
+    "rate": 1.0,
+    "median_latency_s": 166.386
+   },
+   "learned-m0.25": {
+    "rate": 1.0,
+    "median_latency_s": 204.227
+   },
+   "learned-m0.5": {
+    "rate": 1.0,
+    "median_latency_s": 291.8705
+   },
+   "learned-m1.0": {
+    "rate": 1.0,
+    "median_latency_s": 414.227
+   },
+   "learned-m2.0": {
+    "rate": 1.0,
+    "median_latency_s": 679.2335
+   }
+  },
+  "10": {
+   "authored": {
+    "rate": 1.0,
+    "median_latency_s": 726.11
+   },
+   "learned-m0.0": {
+    "rate": 1.0,
+    "median_latency_s": 71.975
+   },
+   "learned-m0.1": {
+    "rate": 1.0,
+    "median_latency_s": 95.91
+   },
+   "learned-m0.25": {
+    "rate": 1.0,
+    "median_latency_s": 111.516
+   },
+   "learned-m0.5": {
+    "rate": 1.0,
+    "median_latency_s": 158.624
+   },
+   "learned-m1.0": {
+    "rate": 1.0,
+    "median_latency_s": 214.016
+   },
+   "learned-m2.0": {
+    "rate": 1.0,
+    "median_latency_s": 365.329
+   }
+  }
+ },
+ "clean": {
+  "authored": 0.0,
+  "learned-m0.0": 9.6,
+  "learned-m0.1": 0.6,
+  "learned-m0.25": 0.0,
+  "learned-m0.5": 0.0,
+  "learned-m1.0": 0.0,
+  "learned-m2.0": 0.0
+ },
+ "config": {
+  "factors": [
+   0.8,
+   0.9,
+   0.95,
+   0.98,
+   1.02,
+   1.05,
+   1.1,
+   1.2,
+   1.5,
+   2.0,
+   2.5
+  ],
+  "rates": [
+   0.25,
+   0.5,
+   1,
+   2,
+   5,
+   10
+  ],
+  "margins": [
+   0.0,
+   0.1,
+   0.25,
+   0.5,
+   1.0,
+   2.0
+  ],
+  "trials": 10,
+  "duration_min": 35.0,
+  "t0_min": 5
+ }
+}

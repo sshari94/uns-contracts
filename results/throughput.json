@@ -1,0 +1,172 @@
+{
+ "n_msgs": 6024,
+ "mean_payload_bytes": 121.808598937583,
+ "offline_us_per_msg": {
+  "none": 0.07581972110086957,
+  "protobuf-schema": 29.461573207181136,
+  "typed-registry": 39.912733233733064,
+  "contracts-learned": 30.884394754316318,
+  "contracts-authored": 37.201846945550784
+ },
+ "end_to_end": {
+  "none": {
+   "runs": [
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 4992.280804748207,
+     "median_latency_ms": 190.69600105285645
+    },
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 5341.396354365407,
+     "median_latency_ms": 199.7382640838623
+    },
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 6233.175191128764,
+     "median_latency_ms": 164.5975112915039
+    }
+   ],
+   "median_msgs_per_s": 5341.396354365407
+  },
+  "protobuf-schema": {
+   "runs": [
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 4492.708122210115,
+     "median_latency_ms": 371.77181243896484
+    },
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 4945.484899298317,
+     "median_latency_ms": 337.5999927520752
+    },
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 4594.760571146129,
+     "median_latency_ms": 277.4474620819092
+    }
+   ],
+   "median_msgs_per_s": 4594.760571146129
+  },
+  "typed-registry": {
+   "runs": [
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 4589.542543363311,
+     "median_latency_ms": 375.927209854126
+    },
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 3931.443534552577,
+     "median_latency_ms": 413.8450622558594
+    },
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 4193.710865594707,
+     "median_latency_ms": 412.8243923187256
+    }
+   ],
+   "median_msgs_per_s": 4193.710865594707
+  },
+  "contracts-learned": {
+   "runs": [
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 3265.521661871098,
+     "median_latency_ms": 777.2085666656494
+    },
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 4388.459074752257,
+     "median_latency_ms": 472.8569984436035
+    },
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 4818.4564904592935,
+     "median_latency_ms": 290.71044921875
+    }
+   ],
+   "median_msgs_per_s": 4388.459074752257
+  },
+  "contracts-authored": {
+   "runs": [
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 4715.587808912076,
+     "median_latency_ms": 253.01647186279297
+    },
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 3151.449811828423,
+     "median_latency_ms": 439.97859954833984
+    },
+    {
+     "delivered": 6024,
+     "sent": 6024,
+     "complete": true,
+     "msgs_per_s": 4624.607447842844,
+     "median_latency_ms": 349.64704513549805
+    }
+   ],
+   "median_msgs_per_s": 4624.607447842844
+  }
+ },
+ "broker_config": "max_queued_messages 0 (unlimited), max_inflight_messages 0 (unlimited), QoS 1",
+ "broker": "mosquitto version 2.0.18",
+ "offline_interleaved_5rounds": {
+  "none": {
+   "median_us": 0.11784047145192503,
+   "min_us": 0.07293608899840093,
+   "max_us": 0.14888047809660662
+  },
+  "protobuf-schema": {
+   "median_us": 26.82009296148099,
+   "min_us": 22.043570551154716,
+   "max_us": 38.78482304117519
+  },
+  "typed-registry": {
+   "median_us": 29.9611512284214,
+   "min_us": 25.09431557105398,
+   "max_us": 43.76390936252623
+  },
+  "contracts-learned": {
+   "median_us": 51.23465156043373,
+   "min_us": 39.3111379481974,
+   "max_us": 54.69303154047947
+  },
+  "contracts-authored": {
+   "median_us": 47.70786669986752,
+   "min_us": 34.02808167329616,
+   "max_us": 54.93790620848577
+  }
+ }
+}
